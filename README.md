@@ -1,4 +1,4 @@
-# libNyx — Modern UI & Liquid Glass for Garry's Mod
+# libNyx — Modern UI & Liquid Glass for Garry's Mod (OLD)
 
 **libNyx 1.0.0** is a client-side UI toolkit for Garry's Mod, featuring custom Derma components, smooth scrolling, notifications, and shader-powered **Liquid Glass** through the bundled RNDX renderer.
 
